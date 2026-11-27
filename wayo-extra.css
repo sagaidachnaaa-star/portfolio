@@ -491,3 +491,143 @@
         font-size: 22px;
     }
 }
+
+/* ================================
+   STORY RESTRUCTURE ADDITIONS
+   Reuses the existing palette (#CA380C / #333 / #EBF6FF),
+   JetBrains Mono labels and 1px dividers.
+================================ */
+
+/* Lists inside info cards ("What I thought / What actually mattered") */
+.wayo-page .info-card ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.wayo-page .info-card li {
+    font-size: 19px;
+    line-height: 1.6;
+    margin-bottom: 6px;
+}
+
+.wayo-page .info-card li:last-child {
+    margin-bottom: 0;
+}
+
+/* Banner without a quote mark (own statement, not a quotation) */
+.wayo-page .ux-quote-banner p:only-child {
+    max-width: 1000px;
+}
+
+/* Build section: tech stack line + two CTAs side by side */
+.wayo-page .split-content p.stack-line {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 18px;
+    line-height: 1.6;
+    font-weight: 500;
+    color: #333;
+}
+
+.wayo-page .cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 28px;
+}
+
+.wayo-page .cta-row .live-cta {
+    margin-top: 0;
+}
+
+.wayo-page .live-cta--secondary {
+    background: transparent;
+    color: #000;
+    border: 1.5px solid #000;
+}
+
+.wayo-page .live-cta--secondary:hover {
+    background: #000;
+    color: #EBF6FF;
+}
+
+/* Spacing for the closing reflection now that it follows a card grid */
+.wayo-page .final-design-section .final-design-divider:first-child {
+    margin-top: 44px;
+}
+
+/* Process artefacts: collapsible, collapsed by default */
+.wayo-page .process-section {
+    padding-bottom: 60px;
+}
+
+.wayo-page .process-list {
+    margin-top: 36px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.55);
+}
+
+.wayo-page .process-item {
+    border-top: 1px solid rgba(0, 0, 0, 0.55);
+}
+
+.wayo-page .process-item summary {
+    list-style: none;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 24px 0;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 26px;
+    font-weight: 500;
+    color: #CA380C;
+    letter-spacing: -0.4px;
+}
+
+.wayo-page .process-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.wayo-page .process-item summary::after {
+    content: "+";
+    font-size: 30px;
+    line-height: 1;
+    color: #333;
+}
+
+.wayo-page .process-item[open] summary::after {
+    content: "−";
+}
+
+.wayo-page .process-item summary:hover::after {
+    color: #CA380C;
+}
+
+.wayo-page .process-item summary:focus-visible {
+    outline: 2px solid #CA380C;
+    outline-offset: 4px;
+}
+
+.wayo-page .process-body {
+    padding: 4px 0 40px;
+}
+
+.wayo-page .process-body .about-project-info {
+    margin-top: 26px;
+}
+
+@media (max-width: 768px) {
+    .wayo-page .process-item summary {
+        font-size: 20px;
+        padding: 20px 0;
+    }
+    .wayo-page .split-content p.stack-line {
+        font-size: 15px;
+    }
+    .wayo-page .info-card li {
+        font-size: 17px;
+    }
+    .wayo-page .cta-row {
+        gap: 12px;
+    }
+}
