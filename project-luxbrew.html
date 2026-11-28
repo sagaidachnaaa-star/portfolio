@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LuxBrew — Iryna Sahaidachna</title>
+  <!-- Reuses the WAYO case-study layout system (split sections, cards, phone rows, lightbox).
+       luxbrew.css only adds the few layouts WAYO doesn't have (diagram grids). -->
+  <link rel="stylesheet" href="styles.css?v=7">
+  <link rel="stylesheet" href="wayo.css?v=7">
+  <link rel="stylesheet" href="wayo-extra.css?v=11">
+  <link rel="stylesheet" href="luxbrew.css?v=9">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Electrolize&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Lexend+Deca:wght@100..900&display=swap" rel="stylesheet">
+  <script src="https://cdn.amplitude.com/libs/analytics-browser-2.45.10-min.js.gz"></script>
+  <script src="analytics.js" defer></script>
+  <link rel="stylesheet" href="accessibility.css?v=1">
+</head>
+
+<body id="top" class="wayo-page luxbrew-page">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="header">
+        <div class="page-container header-inner">
+            <div class="logo">
+                <a href="index.html">IRYNA SAHAIDACHNA</a>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="nav">
+                <ul class="nav-links">
+                    <li><a href="index.html#work">Work</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+
+                <a class="cv-button" href="https://drive.google.com/file/d/1xqmo0mlseJ5Sgl7gSXcv04bjlP6XzUiI/view?usp=sharing" target="_blank" rel="noopener">MY CV<span class="visually-hidden"> (opens in a new tab)</span></a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" tabindex="-1" class="project-page">
+        <div class="page-container">
+            <div class="back-home">
+                <a href="index.html">
+                    <span class="back-arrow" aria-hidden="true">←</span>
+                    <span>Back to home page</span>
+                </a>
+            </div>
+
+            <section class="project-hero">
+                <div class="project-title">
+                    <span class="project-flag" aria-hidden="true">☕</span>
+                    <h1>LuxBrew</h1>
+                </div>
+                <div class="status-pill"><span class="status-dot"></span>High-fidelity concept</div>
+            </section>
+
+            <div class="mockup-frame" tabindex="0" role="region" aria-label="LuxBrew app screens">
+                <img src="images/luxbrew/luxbrew_home.png" alt="LuxBrew Home screen showing the machine is online and ready to brew, with water and bean levels">
+                <img src="images/luxbrew/luxbrew_brew_everyday.png" alt="LuxBrew Make coffee screen in Everyday mode with drink, strength and cup options">
+                <img src="images/luxbrew/luxbrew_brewing.png" alt="LuxBrew brewing screen with a timer and the stages heating, grinding, extracting and done">
+            </div>
+
+            <section class="about-project">
+                <div class="about-project-container">
+                    <div class="about-project-left">
+                        <h2>LuxBrew,<br>in short</h2>
+                    </div>
+
+                    <div class="about-project-right">
+                        <p>LuxBrew is an iOS app concept for a connected premium coffee machine, designed to make everyday brewing effortless while offering greater control for coffee enthusiasts.</p>
+                        <p>The experience brings together one-tap brewing, personalised coffee settings, scheduling and machine management in a single interface.</p>
+                        <p>Developed as a five-day solo product design challenge, the concept explores how simplicity, personalisation and real-time feedback can improve the connected coffee experience. Design decisions were informed by competitive analysis and user assumptions, with further validation proposed as the next step.</p>
+
+                        <dl class="about-project-info lux-meta">
+                            <div class="lux-meta-item"><dt>Role:</dt><dd>Product Designer</dd></div>
+                            <div class="lux-meta-item"><dt>Duration:</dt><dd>5 days</dd></div>
+                            <div class="lux-meta-item"><dt>Platform:</dt><dd>iOS</dd></div>
+                            <div class="lux-meta-item"><dt>Type:</dt><dd>Design Challenge</dd></div>
+                            <div class="lux-meta-item"><dt>Status:</dt><dd>High-fidelity concept</dd></div>
+                            <div class="lux-meta-item"><dt>Team:</dt><dd>Solo project</dd></div>
+                        </dl>
+
+                        <div class="about-project-divider"></div>
+
+                        <div class="about-project-links">
+                            <a class="project-link" href="https://www.figma.com/design/AHurb8O5jGJKbcYcmf3sVn/LuxBrew---Final-Submission?node-id=1-2&t=vINXbQa9w8XVcuTi-1" target="_blank" rel="noopener">
+                                <img class="link-icon" src="images/figma.svg" alt="">
+                                <span>OPEN FIGMA FILE<span class="visually-hidden"> (opens in a new tab)</span></span>
+                                <span aria-hidden="true">↗</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 1. Problem and design objectives -->
+            <section>
+                <div class="split-section">
+                    <div class="split-label">
+                        <h2>The<br>problem</h2>
+                    </div>
+                    <div class="split-content lux-problem">
+                        <p class="split-eyebrow">The user challenge</p>
+                        <p>Smart coffee machines offer advanced functionality, but repeated steps, complex settings and unclear machine feedback can make everyday brewing unnecessarily complicated.</p>
+                        <p>LuxBrew explores the needs of two potential user groups: everyday coffee drinkers who value speed and convenience, and coffee enthusiasts who want greater control over their brewing experience.</p>
+                        <p>The challenge is to accommodate both without compromising simplicity or flexibility.</p>
+                        <p class="split-eyebrow">The business opportunity</p>
+                        <p>In a market with established competitors such as Philips, De'Longhi and JURA, a seamless digital experience could help a premium coffee brand differentiate itself and encourage regular product engagement.</p>
+                    </div>
+                </div>
+
+                <div class="ux-quote-banner">
+                    <p>How might we <span>simplify everyday brewing</span> without sacrificing <span>control</span> for coffee enthusiasts?</p>
+                </div>
+            </section>
+
+            <div class="split-divider"></div>
+
+            <section>
+                <div class="split-section">
+                    <div class="split-label">
+                        <h2>Design<br>objectives</h2>
+                    </div>
+                    <div class="split-content">
+                        <p>Four design objectives guided the concept, each paired with proposed success metrics for future validation.</p>
+                    </div>
+                </div>
+
+                <div class="card-grid lux-objectives">
+                    <div class="info-card">
+                        <span class="card-eyebrow">01 — Effortless brewing</span>
+                        <p>Reduce friction in everyday brewing and simplify recurring coffee routines.</p>
+                        <p class="lux-metric"><strong>Proposed success metrics:</strong> Time to start brewing, number of steps, scheduling task completion rate.</p>
+                    </div>
+                    <div class="info-card">
+                        <span class="card-eyebrow">02 — Personalised control</span>
+                        <p>Offer flexible brewing settings without overwhelming everyday users.</p>
+                        <p class="lux-metric"><strong>Proposed success metrics:</strong> Recipe customisation completion rate and perceived ease of use.</p>
+                    </div>
+                    <div class="info-card">
+                        <span class="card-eyebrow">03 — Confident machine care</span>
+                        <p>Help users understand machine alerts and take appropriate action.</p>
+                        <p class="lux-metric"><strong>Proposed success metrics:</strong> Alert comprehension and successful error recovery rate.</p>
+                    </div>
+                    <div class="info-card">
+                        <span class="card-eyebrow">04 — Clear brewing feedback</span>
+                        <p>Keep users informed throughout the brewing process, from start to completion.</p>
+                        <p class="lux-metric"><strong>Proposed success metrics:</strong> Brewing status recognition accuracy.</p>
+                    </div>
+                </div>
+            </section>
+
+            <div class="split-divider"></div>
+
+            <!-- 2. Competitive analysis -->
+            <section>
+                <div class="split-section">
+                    <div class="split-label">
+                        <h2>Competitive<br>analysis</h2>
+                    </div>
+                    <div class="split-content">
+                        <p>I analysed three existing connected coffee apps — JURA J.O.E., La Marzocco and De'Longhi Coffee — focusing on their functionality, interaction patterns and publicly reported usability issues.</p>
+                        <p>The analysis highlighted opportunities to improve connection status, brewing feedback and everyday interactions. These insights informed the design direction for LuxBrew, with a focus on simplicity, clarity and reliability.</p>
+                    </div>
+                </div>
+
+                <div class="card-grid">
+                    <div class="info-card">
+                        <span class="card-eyebrow">JURA J.O.E.</span>
+                        <p><strong>Strengths:</strong> custom recipes and settings, supported by maintenance guides and videos.</p>
+                        <p><strong>Reported pain points:</strong> individual user reviews mention connection and repeated PIN issues. Brewing completion feedback may also be unclear.</p>
+                        <p><strong>Design implications:</strong> clear connection and brewing status, and machine care that's easy to follow.</p>
+                    </div>
+                    <div class="info-card">
+                        <span class="card-eyebrow">La Marzocco</span>
+                        <p><strong>Strengths:</strong> remote machine control, scheduled power-on, and advanced settings with brewing information.</p>
+                        <p><strong>Reported pain points:</strong> one user review describes an extra step to select a machine, even for owners of a single machine. Users have also requested a persistent, full-screen shot timer.</p>
+                        <p><strong>Design implications:</strong> open directly to the machine dashboard when only one machine is connected, and keep brewing progress easy to access.</p>
+                    </div>
+                    <div class="info-card">
+                        <span class="card-eyebrow">De'Longhi Coffee</span>
+                        <p><strong>Strengths:</strong> remote coffee preparation, personalised drinks and saved recipes.</p>
+                        <p><strong>Reported pain points:</strong> some user reviews mention problems saving recipes, as well as connection delays and repeated disconnections.</p>
+                        <p><strong>Design implications:</strong> transparent connection and machine status, and reliable saving with visible confirmation.</p>
+                    </div>
+                </div>
+            </section>
+
+            <div class="split-divider"></div>
+
+            <!-- 3. User assumptions -->
+            <section>
+                <div class="split-section">
+                    <div class="split-label">
+                        <h2>User<br>assumptions</h2>
+                    </div>
+                    <div class="split-content">
+                        <p>Based on competitive analysis and desk research, I developed two assumption-based personas: an everyday coffee drinker who values convenience and a coffee enthusiast who values precision and personalisation. Their potential needs, behaviours and frustrations guided my design decisions and provide a foundation for future validation.</p>
+                    </div>
+                </div>
+
+                <div class="card-grid">
+                    <div class="info-card">
+                        <span class="card-eyebrow">Assumption · Everyday drinker</span>
+                        <p><strong>Lily, 28.</strong> 1–2 cups a day, busy mornings, wants quick one-tap coffee. <em>“I want my coffee ready when I wake up, without thinking about how the machine works.”</em></p>
+                        <p><strong>Gets in the way:</strong> repeating the same steps every morning, confusing alerts and maintenance terms, complex settings for a simple drink, and not knowing whether scheduled coffee will be ready.</p>
+                        <p><strong>Needs:</strong> simple automation, clear machine status, everyday language and reliable favourites.</p>
+                    </div>
+                    <div class="info-card">
+                        <span class="card-eyebrow">Assumption · Coffee enthusiast</span>
+                        <p><strong>Alex, 32.</strong> 2–3 cups a day, enjoys the brewing process, uses custom settings and recipes. <em>“I want to adjust every detail and enjoy my favourite coffee exactly how I like it, every time.”</em></p>
+                        <p><strong>Gets in the way:</strong> limited access to advanced controls, inconsistent results when recreating recipes, difficulty following a brew in real time, and setting the same parameters again and again.</p>
+                        <p><strong>Needs:</strong> precise controls, saved recipes and reliable connectivity.</p>
+                    </div>
+                </div>
+
+                <div class="split-section">
+                    <div aria-hidden="true"></div>
+                    <div class="split-content">
+                        <p>I documented the available evidence alongside assumptions that require further validation.</p>
+                    </div>
+                </div>
+
+                <div class="research-evidence lightbox-trigger" tabindex="0" role="button" aria-label="Open the assumptions versus verified table in a larger view" data-lightbox-src="images/luxbrew/luxbrew_assumptions.png" data-lightbox-alt="Table of statements marked as verified by desk research or as assumptions, with how each would be validated">
+                    <img src="images/luxbrew/luxbrew_assumptions.png" alt="Table of statements marked as verified by desk research or as assumptions, with how each would be validated">
+                </div>
+            </section>
+
+            <div class="split-divider"></div>
+
+            <!-- 4. Feature prioritisation -->
+            <section>
+                <div class="split-section">
+                    <div class="split-label">
+                        <h2>Feature<br>prioritisation</h2>
+                    </div>
+                    <div class="split-content">
+                        <p>I prioritised the core coffee experience, focusing on machine setup, brewing, scheduling, maintenance and error handling. Features were selected based on their relevance to the primary user journey and their potential to reduce friction in everyday use.</p>
+                    </div>
+                </div>
+
+                <div class="card-grid">
+                    <div class="info-card">
+                        <span class="card-eyebrow">Core priority — Drink selection and brewing</span>
+                        <p>Clear drink selection and intuitive everyday controls, with advanced settings available when needed.</p>
+                        <p><strong>Why:</strong> Establish a simple and accessible brewing experience from the first interaction.</p>
+                    </div>
+                    <div class="info-card">
+                        <span class="card-eyebrow">Secondary priority — Favourites and one-tap brewing</span>
+                        <p>Saved favourites and one-tap brewing to simplify recurring coffee routines.</p>
+                        <p><strong>Why:</strong> Reduce repetitive interactions and make returning users' preferred drinks easier to access.</p>
+                    </div>
+                    <div class="info-card">
+                        <span class="card-eyebrow">Out of scope — Recipes and Shop</span>
+                        <p>Dedicated Recipes and Shop sections were reserved for future iterations to maintain focus on the core brewing experience.</p>
+                    </div>
+                    <div class="info-card">
+                        <span class="card-eyebrow">Future opportunity — Post-brew feedback</span>
+                        <p>Explore a simple post-brew feedback mechanism that allows users to indicate whether their coffee was too bitter, weak or sweet. This could inform personalised brewing recommendations in future iterations.</p>
+                    </div>
+                </div>
+
+                <div class="research-evidence lightbox-trigger" tabindex="0" role="button" aria-label="Open the information architecture in a larger view" data-lightbox-src="images/luxbrew/luxbrew_ia.png" data-lightbox-alt="LuxBrew information architecture showing the main journey, out-of-scope areas and error states">
+                    <img src="images/luxbrew/luxbrew_ia.png" alt="LuxBrew information architecture showing the main journey, out-of-scope areas and error states">
+                </div>
+            </section>
+
+            <div class="split-divider"></div>
+
+            <!-- 5. User flows -->
+            <section>
+                <div class="split-section">
+                    <div class="split-label">
+                        <h2>User<br>flows</h2>
+                    </div>
+                    <div class="split-content">
+                        <p>I mapped an owner's journey across six moments, from unboxing to the first cup tasting wrong. The low points were where something fails: the machine isn't found, the tank is empty, the morning routine didn't run.</p>
+                        <p>So each of the three core flows has its failure path designed alongside the happy path, not added afterwards.</p>
+                    </div>
+                </div>
+
+                <div class="research-evidence lightbox-trigger" tabindex="0" role="button" aria-label="Open the main user journey in a larger view" data-lightbox-src="images/luxbrew/luxbrew_journey.png" data-lightbox-alt="Main user journey across set up, first brew, daily routine, something going wrong, machine care and the first cup tasting wrong">
+                    <img src="images/luxbrew/luxbrew_journey.png" alt="Main user journey across set up, first brew, daily routine, something going wrong, machine care and the first cup tasting wrong">
+                </div>
+
+                <div class="lux-flow-grid">
+                    <figure class="lux-flow">
+                        <div class="lightbox-trigger" tabindex="0" role="button" aria-label="Open Flow A, set up my machine, in a larger view" data-lightbox-src="images/luxbrew/luxbrew_flow_a.png" data-lightbox-alt="Flow A: set up my machine, with a retry, enter code and connection help path when the machine isn't found">
+                            <img src="images/luxbrew/luxbrew_flow_a.png" alt="Flow A: set up my machine">
+                        </div>
+                        <figcaption><span>Flow A — Set up my machine</span>If the machine isn't found: retry or enter a code, then connection help.</figcaption>
+                    </figure>
+                    <figure class="lux-flow">
+                        <div class="lightbox-trigger" tabindex="0" role="button" aria-label="Open Flow B, make my coffee, in a larger view" data-lightbox-src="images/luxbrew/luxbrew_flow_b.png" data-lightbox-alt="Flow B: make my coffee, with a refill path when water or beans are empty">
+                            <img src="images/luxbrew/luxbrew_flow_b.png" alt="Flow B: make my coffee">
+                        </div>
+                        <figcaption><span>Flow B — Make my coffee</span>If water or beans are empty: refill, then back to brewing.</figcaption>
+                    </figure>
+                    <figure class="lux-flow">
+                        <div class="lightbox-trigger" tabindex="0" role="button" aria-label="Open Flow C, schedule my coffee, in a larger view" data-lightbox-src="images/luxbrew/luxbrew_flow_c.png" data-lightbox-alt="Flow C: schedule my coffee, with a pre-brew readiness check that notifies the user before the brew">
+                            <img src="images/luxbrew/luxbrew_flow_c.png" alt="Flow C: schedule my coffee">
+                        </div>
+                        <figcaption><span>Flow C — Schedule my coffee</span>A readiness check runs before the brew and notifies the user if something's missing.</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <div class="split-divider"></div>
+
+            <!-- 6. Key design decisions and alternatives -->
+            <section>
+                <div class="split-section">
+                    <div class="split-label">
+                        <h2>Key decisions<br>&amp; alternatives</h2>
+                    </div>
+                    <div class="split-content">
+                        <p>The clearest example is Home. I wireframed two versions. Approach A gave scheduling its own large card with a “Create schedule” button. It made scheduling easy to discover, but it competed with the main “Make coffee” action and took up too much of the screen.</p>
+                        <p>I chose Approach B: a compact “Schedule your coffee” shortcut. It keeps brewing as the primary action while keeping scheduling within reach, and leaves room for machine status and maintenance. The cost is that it may be less noticeable to first-time users, which is something I'd want to test.</p>
+                    </div>
+                </div>
+
+                <div class="research-evidence lightbox-trigger" tabindex="0" role="button" aria-label="Open the two Home approaches in a larger view" data-lightbox-src="images/luxbrew/luxbrew_two_approaches.png" data-lightbox-alt="Two wireframe approaches for Home: Approach A with a large scheduling card, not chosen, and Approach B with a compact scheduling shortcut, chosen">
+                    <img src="images/luxbrew/luxbrew_two_approaches.png" alt="Two wireframe approaches for Home: Approach A with a large scheduling card, not chosen, and Approach B with a compact scheduling shortcut, chosen">
+                </div>
+
+                <div class="card-grid">
+                    <div class="info-card">
+                        <span class="card-eyebrow">1. Brewing comes first</span>
+                        <p><strong>Problem:</strong> people want to make coffee quickly, without navigating several screens.</p>
+                        <p><strong>Decision:</strong> machine readiness and the main “Make coffee” action sit at the top of Home, with scheduling and machine care close by.</p>
+                    </div>
+                    <div class="info-card">
+                        <span class="card-eyebrow">2. Simple by default, advanced when needed</span>
+                        <p><strong>Problem:</strong> everyday drinkers want convenience, while enthusiasts want more control.</p>
+                        <p><strong>Decision:</strong> everyday settings (strength and cups) are kept separate from optional advanced brewing parameters.</p>
+                    </div>
+                    <div class="info-card">
+                        <span class="card-eyebrow">3. Clear feedback and recovery</span>
+                        <p><strong>Problem:</strong> a remote brew can fail when the machine needs attention, leaving people unsure whether their coffee is being made.</p>
+                        <p><strong>Decision:</strong> show machine status and brewing progress, and give step-by-step guidance when water or beans run out.</p>
+                    </div>
+                </div>
+            </section>
+
+            <div class="split-divider"></div>
+
+            <!-- 7. Everyday vs advanced -->
+            <section class="final-design-section">
+                <div class="final-design-heading">
+                    <h2>Everyday<br>vs advanced</h2>
+                    <p>
+                        The central design challenge was balancing simplicity with flexibility. Everyday coffee drinkers should be able to brew without technical knowledge, while enthusiasts should have access to more precise controls without adding complexity to the default experience.
+                    </p>
+                </div>
+
+                <div class="final-design-grid-row">
+                    <div class="final-design-copy">
+                        <span class="design-label">Make coffee</span>
+                        <h3>One sheet, two levels of control</h3>
+                            <p>I used progressive disclosure to separate everyday brewing from advanced customisation within the same interface.</p>
+                            <p>Everyday mode prioritises six popular drinks, strength and cup quantity, allowing users to start brewing without navigating through unnecessary settings.</p>
+                            <p>Advanced mode provides control over brewing temperature, water volume and dose. Switching between modes preserves previous selections, allowing users to explore additional settings without restarting the process.</p>
+                            <p>Both modes support saving personalised drinks as favourites, reducing repetitive interactions in future brewing sessions.</p>
+                    </div>
+
+                    <div class="final-design-image final-design-image-group">
+                        <img src="images/luxbrew/luxbrew_brew_everyday.png" alt="Make coffee in Everyday mode: drink chips, strength and cups">
+                        <img src="images/luxbrew/luxbrew_brew_advanced.png" alt="Make coffee in Advanced mode: brew temperature, water volume and dose controls">
+                    </div>
+                </div>
+            </section>
+
+            <div class="split-divider"></div>
+
+            <!-- 8. Machine status and error handling -->
+            <section class="final-design-section">
+                <div class="final-design-heading">
+                    <h2>Machine status<br>&amp; errors</h2>
+                    <div class="lux-heading-text">
+                        <p>Designing for a connected physical product requires considering both digital interactions and hardware limitations. Machine readiness, connectivity and maintenance directly influence whether a user can successfully complete a task.</p>
+                        <p>My approach prioritised error prevention, clear system feedback and actionable recovery.</p>
+                    </div>
+                </div>
+
+                <div class="final-design-grid-row">
+                    <div class="final-design-copy">
+                        <span class="design-label">Connecting</span>
+                        <h3>Reducing connection friction</h3>
+                            <p>Nearby machines are displayed with identifiable names and unique identifiers to help users select the correct device.</p>
+                            <p>Manual code entry provides an alternative when automatic discovery fails, while contextual Bluetooth guidance helps users troubleshoot connection issues.</p>
+                            <p>After successful pairing, users can personalise the machine name for easier recognition in future interactions.</p>
+                            <p>This approach addresses connectivity issues reported in competitor reviews without making automatic discovery the only available connection method.</p>
+                    </div>
+
+                    <div class="final-design-image final-design-image-group">
+                        <img src="images/luxbrew/luxbrew_find_machine.png" alt="Let's find your machine: a list of nearby LuxBrew machines with identifiers">
+                        <img src="images/luxbrew/luxbrew_connected.png" alt="Your machine is connected, with a field to name the machine">
+                    </div>
+                </div>
+
+                <div class="final-design-grid-row">
+                    <div class="final-design-copy">
+                        <span class="design-label">Home &amp; brewing</span>
+                        <h3>Always knowing what the machine is doing</h3>
+                            <p>The home screen prioritises machine readiness and the primary brewing action, followed by scheduling, water and bean levels, and upcoming maintenance.</p>
+                            <p>This hierarchy helps users understand whether the machine is available before initiating a brew, while keeping secondary information accessible without competing with the primary action.</p>
+                            <p>During brewing, a dedicated progress screen communicates the current stage through a timer and visual indicators. A persistent Stop button maintains user control throughout the process.</p>
+                            <p>These decisions address the unclear brewing feedback identified during competitive analysis.</p>
+                    </div>
+
+                    <div class="final-design-image final-design-image-group">
+                        <img src="images/luxbrew/luxbrew_home.png" alt="Home: online status, ready to brew, water and bean levels and the next self-clean">
+                        <img src="images/luxbrew/luxbrew_brewing.png" alt="Brewing: a 0:24 timer and the current stage, extracting">
+                    </div>
+                </div>
+
+                <div class="final-design-grid-row">
+                    <div class="final-design-copy">
+                        <span class="design-label">Scheduling</span>
+                        <h3>Designing around a physical limitation</h3>
+                            <p>Scheduling introduces a challenge beyond the digital interface: the machine needs sufficient water, beans and a cup positioned beneath the dispenser.</p>
+                            <p>The scheduling flow makes preparation requirements visible before users confirm their routine, reducing uncertainty around automated brewing.</p>
+                            <p>The proposed experience includes readiness checks before scheduled brewing and clear feedback when a scheduled brew cannot be completed.</p>
+                    </div>
+
+                    <div class="final-design-image final-design-image-group">
+                        <img src="images/luxbrew/luxbrew_schedule.png" alt="When should your coffee brew: 06:45 on weekdays, with water and bean levels and a cup reminder">
+                        <img src="images/luxbrew/luxbrew_my_schedules.png" alt="My schedules: next brew Monday 06:45 with an active toggle">
+                    </div>
+                </div>
+
+                <div class="final-design-grid-row">
+                    <div class="final-design-copy">
+                        <span class="design-label">When something goes wrong</span>
+                        <h3>Plain language and a way back</h3>
+                            <p>Error messages explain what happened, why it happened and what users can do next, rather than relying on technical error codes.</p>
+                            <p>When brewing is interrupted by an empty water tank, the interface provides step-by-step recovery instructions while preserving the user's coffee settings.</p>
+                            <p>For a skipped scheduled brew, the interface communicates the reason, confirms that no coffee was prepared and clarifies that future schedules remain active.</p>
+                            <p>The aim is to minimise repeated effort and help users recover confidently without restarting the entire journey.</p>
+                    </div>
+
+                    <div class="final-design-image final-design-image-group">
+                        <img src="images/luxbrew/luxbrew_error_water.png" alt="Brewing interrupted: water tank is empty, with three steps to refill it">
+                        <img src="images/luxbrew/luxbrew_error_skipped.png" alt="Brew skipped: your 06:45 brew was skipped because the water tank was empty">
+                    </div>
+                </div>
+            </section>
+
+            <div class="split-divider"></div>
+
+            <!-- 9. Visual design -->
+            <section>
+                <div class="split-section">
+                    <div class="split-label">
+                        <h2>Visual<br>design</h2>
+                    </div>
+                    <div class="split-content">
+                        <p>I wanted it to feel premium through restraint rather than decoration. That meant a warm off-white background (#F6F6F3), near-black for the main actions (#0E181A), and a single blue (#304CB3) saved for the moments that matter: the status card, brewing and confirmations. Red (#FF5A3D) only ever means something needs attention.</p>
+                        <p>I built a small design system alongside the screens: 10 colour variables, 7 text styles (including a large number style for timers like 06:45), an 8 / 16 / 24 spacing scale, a 4-column iPhone grid and 5 components: buttons, drink chips, toggles, inputs and the tab bar.</p>
+                    </div>
+                </div>
+
+                <div class="lux-image-grid">
+                    <div class="lightbox-trigger" tabindex="0" role="button" aria-label="Open the LuxBrew colour palette in a larger view" data-lightbox-src="images/luxbrew/luxbrew_colour.png" data-lightbox-alt="LuxBrew colour palette: surfaces, text, action and brand, and status colours">
+                        <img src="images/luxbrew/luxbrew_colour.png" alt="LuxBrew colour palette: surfaces, text, action and brand, and status colours">
+                    </div>
+                    <div class="lightbox-trigger" tabindex="0" role="button" aria-label="Open the LuxBrew components in a larger view" data-lightbox-src="images/luxbrew/luxbrew_components.png" data-lightbox-alt="LuxBrew components: buttons, drink chips, toggle, input field states and tab bar">
+                        <img src="images/luxbrew/luxbrew_components.png" alt="LuxBrew components: buttons, drink chips, toggle, input field states and tab bar">
+                    </div>
+                </div>
+
+                <div class="research-evidence lightbox-trigger" tabindex="0" role="button" aria-label="Open the LuxBrew type scale in a larger view" data-lightbox-src="images/luxbrew/luxbrew_typography.png" data-lightbox-alt="LuxBrew type scale with seven text styles">
+                    <img src="images/luxbrew/luxbrew_typography.png" alt="LuxBrew type scale with seven text styles">
+                </div>
+            </section>
+
+            <div class="split-divider"></div>
+
+            <!-- 10. Trade-offs -->
+            <section>
+                <div class="split-section">
+                    <div class="split-label">
+                        <h2>Trade-offs</h2>
+                    </div>
+                    <div class="split-content">
+                        <p>Every decision above has a cost. These are the ones I'd watch most closely in testing.</p>
+                    </div>
+                </div>
+
+                <div class="card-grid">
+                    <div class="info-card">
+                        <span class="card-eyebrow">Brewing first</span>
+                        <p>Advanced controls are less prominent. They're still available while customising a drink, but enthusiasts have to look for them.</p>
+                    </div>
+                    <div class="info-card">
+                        <span class="card-eyebrow">Simple by default</span>
+                        <p>Advanced users need an extra step to reach the parameters they care about.</p>
+                    </div>
+                    <div class="info-card">
+                        <span class="card-eyebrow">Clear feedback and recovery</span>
+                        <p>More status and error states make the interface more complex, but they help people understand what's happening and what to do next.</p>
+                    </div>
+                    <div class="info-card">
+                        <span class="card-eyebrow">Compact navigation</span>
+                        <p>The active tab expands to show its label, while inactive tabs show only an icon. That's cleaner, but icon-only tabs may be harder to recognise, especially Recipes and Machine.</p>
+                    </div>
+                </div>
+            </section>
+
+            <div class="split-divider"></div>
+
+            <!-- 11. Proposed validation and next steps -->
+            <section>
+                <div class="split-section">
+                    <div class="split-label">
+                        <h2>Validation<br>plan</h2>
+                    </div>
+                    <div class="split-content">
+                        <p>I would conduct 5–6 moderated usability testing sessions with everyday coffee drinkers and coffee enthusiasts. Each 30-minute session would use an interactive Figma prototype and a think-aloud approach to evaluate the core user journeys.</p>
+                    </div>
+                </div>
+
+                <div class="card-grid">
+                    <div class="info-card">
+                        <span class="card-eyebrow">1. Connect a new machine</span>
+                        <p><strong>Hypothesis:</strong> Clear device identification and alternative pairing methods help users complete machine setup independently.</p>
+                        <p><strong>Success criteria:</strong> Task completion rate, time on task, connection errors and requests for assistance.</p>
+                    </div>
+                    <div class="info-card">
+                        <span class="card-eyebrow">2. Check machine status</span>
+                        <p><strong>Hypothesis:</strong> Prioritising machine readiness and resource levels helps users understand whether they can start brewing.</p>
+                        <p><strong>Success criteria:</strong> Accurate interpretation of machine status and time needed to identify readiness.</p>
+                    </div>
+                    <div class="info-card">
+                        <span class="card-eyebrow">3. Make a personalised coffee</span>
+                        <p><strong>Hypothesis:</strong> Separating everyday and advanced controls supports different levels of brewing experience without unnecessary complexity.</p>
+                        <p><strong>Success criteria:</strong> Successful recipe customisation, navigation errors and perceived ease of use.</p>
+                    </div>
+                    <div class="info-card">
+                        <span class="card-eyebrow">4. Plan ahead</span>
+                        <p><strong>Hypothesis:</strong> Clear scheduling controls and preparation reminders help users configure recurring coffee routines confidently.</p>
+                        <p><strong>Success criteria:</strong> Successful schedule creation, correct interpretation of preparation requirements and time on task.</p>
+                    </div>
+                </div>
+
+                <div class="split-section">
+                    <div aria-hidden="true"></div>
+                    <div class="split-content">
+                        <p>The findings would inform subsequent design iterations, particularly around machine connection, brewing customisation, scheduling and error recovery. Hardware-dependent behaviour would require additional validation with a functional coffee machine.</p>
+                        <p class="split-eyebrow">Next steps</p>
+                        <ul>
+                            <li><strong>Validate user assumptions.</strong> Conduct user interviews and review available product data to better understand coffee routines, behaviours and expectations.</li>
+                            <li><strong>Assess technical feasibility.</strong> Collaborate with product managers, engineers and hardware specialists to evaluate connectivity, machine capabilities and automated brewing constraints.</li>
+                            <li><strong>Gather design feedback.</strong> Review interaction patterns, accessibility, visual hierarchy and component consistency through design critique.</li>
+                            <li><strong>Test and iterate.</strong> Evaluate core journeys, brewing feedback and error recovery through usability testing before refining the experience.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 12. Reflection -->
+            <section class="final-design-section">
+                <div class="final-design-divider"></div>
+                <div class="learned-container">
+                    <div class="learned-left">
+                        <h2>Reflection</h2>
+                    </div>
+
+                    <div class="learned-right">
+                        <p>LuxBrew reinforced the importance of designing beyond the interface. In connected products, the experience depends not only on usability but also on hardware capabilities, system reliability and clear communication between the physical and digital product.</p>
+                        <p>The challenge also highlighted the value of progressive disclosure, thoughtful feature prioritisation and designing for unsuccessful journeys alongside successful ones.</p>
+                        <p>Balancing simplicity with advanced functionality requires careful decisions about what to show, when to show it and how much control to give users at each stage of their journey.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact -->
+            <section class="contact" id="contact">
+                <div class="container-contact">
+                    <div class="contact-content">
+                        <div class="contact-left">
+                            <h3>Let's create<br>something<br>meaningful!</h3>
+                        </div>
+
+                        <div class="contact-right">
+                            <div class="contact-links">
+                                <a href="https://drive.google.com/file/d/1xqmo0mlseJ5Sgl7gSXcv04bjlP6XzUiI/view?usp=sharing" target="_blank" rel="noopener">CV<span class="visually-hidden"> (opens in a new tab)</span></a>
+                                <a href="https://www.linkedin.com/in/iryna-sahaidachna-98b002268/" target="_blank" rel="noopener">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a>
+                                <a href="mailto:sagaidachnaaa@gmail.com">Email</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <footer class="footer">
+                        <p>Portfolio 2026</p>
+                        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+                    </footer>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <div class="lightbox-overlay" id="lightbox-overlay" role="dialog" aria-modal="true" aria-label="Enlarged image" aria-hidden="true">
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close image">×</button>
+        <img src="" alt="" id="lightbox-image">
+    </div>
+
+    <script>
+        (function () {
+            var overlay = document.getElementById('lightbox-overlay');
+            var img = document.getElementById('lightbox-image');
+            var closeBtn = document.getElementById('lightbox-close');
+            var triggers = document.querySelectorAll('.lightbox-trigger');
+
+            var lastFocus = null;
+
+            function openLightbox(src, alt) {
+                lastFocus = document.activeElement;
+                img.src = src;
+                img.alt = alt || '';
+                overlay.classList.add('is-open');
+                overlay.setAttribute('aria-hidden', 'false');
+                document.body.style.overflow = 'hidden';
+                closeBtn.focus();
+            }
+
+            function closeLightbox() {
+                overlay.classList.remove('is-open');
+                overlay.setAttribute('aria-hidden', 'true');
+                document.body.style.overflow = '';
+                img.src = '';
+                if (lastFocus) lastFocus.focus();
+            }
+
+            /* Keep keyboard focus inside the open dialog */
+            overlay.addEventListener('keydown', function (e) {
+                if (e.key === 'Tab' && overlay.classList.contains('is-open')) {
+                    e.preventDefault();
+                    closeBtn.focus();
+                }
+            });
+
+            triggers.forEach(function (el) {
+                el.addEventListener('click', function () {
+                    openLightbox(el.getAttribute('data-lightbox-src'), el.getAttribute('data-lightbox-alt'));
+                });
+                el.addEventListener('keydown', function (e) {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        openLightbox(el.getAttribute('data-lightbox-src'), el.getAttribute('data-lightbox-alt'));
+                    }
+                });
+            });
+
+            closeBtn.addEventListener('click', closeLightbox);
+            overlay.addEventListener('click', function (e) {
+                if (e.target === overlay) closeLightbox();
+            });
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && overlay.classList.contains('is-open')) closeLightbox();
+            });
+        })();
+    </script>
+</body>
+</html>

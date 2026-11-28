@@ -707,3 +707,27 @@ body {
     }
 }
 }
+
+/* LuxBrew card: the screens are flat exports (no device frame), so they get
+   rounded corners and are sized by height to keep the iPhone ratio. */
+.work-card4-image-box .bk-mobile.lux-screen {
+    width: auto;
+    height: 260px;
+    max-height: 260px;
+    border-radius: 16px;
+}
+
+@media (max-width: 1024px) {
+    .work-card4-image-box .bk-mobile.lux-screen {
+        height: 240px;
+        max-height: 240px;
+    }
+}
+
+@media (max-width: 768px) {
+    .work-card4-image-box .bk-mobile.lux-screen {
+        height: 200px;
+        max-height: 200px;
+        border-radius: 12px;
+    }
+}

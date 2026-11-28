@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>WAYO</title>
+  <title>WAYO — Iryna Sahaidachna</title>
   <link rel="stylesheet" href="styles.css?v=7">
   <link rel="stylesheet" href="wayo.css?v=7">
   <link rel="stylesheet" href="wayo-extra.css?v=11">
@@ -12,9 +12,11 @@
   <link href="https://fonts.googleapis.com/css2?family=Electrolize&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Lexend+Deca:wght@100..900&display=swap" rel="stylesheet">
   <script src="https://cdn.amplitude.com/libs/analytics-browser-2.45.10-min.js.gz"></script>
   <script src="analytics.js" defer></script>
+  <link rel="stylesheet" href="accessibility.css?v=1">
 </head>
 
 <body id="top" class="wayo-page">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header class="header">
         <div class="page-container header-inner">
             <div class="logo">
@@ -28,30 +30,30 @@
                     <li><a href="#contact">Contact</a></li>
                 </ul>
 
-                <a class="cv-button" href="https://drive.google.com/file/d/1xqmo0mlseJ5Sgl7gSXcv04bjlP6XzUiI/view?usp=sharing" target="_blank">MY CV</a>
+                <a class="cv-button" href="https://drive.google.com/file/d/1xqmo0mlseJ5Sgl7gSXcv04bjlP6XzUiI/view?usp=sharing" target="_blank" rel="noopener">MY CV<span class="visually-hidden"> (opens in a new tab)</span></a>
             </nav>
         </div>
     </header>
 
-    <main class="project-page">
+    <main id="main-content" tabindex="-1" class="project-page">
         <div class="page-container">
             <div class="back-home">
                 <a href="index.html">
-                    <span class="back-arrow">←</span>
+                    <span class="back-arrow" aria-hidden="true">←</span>
                     <span>Back to home page</span>
                 </a>
             </div>
 
             <section class="project-hero">
                 <div class="project-title">
-                    <span class="project-flag">🧭</span>
+                    <span class="project-flag" aria-hidden="true">🧭</span>
                     <h1>WAYO</h1>
                 </div>
                 <div class="status-pill"><span class="status-dot"></span>Functional MVP · Ongoing</div>
             </section>
 
             <section class="project-mockups">
-                <video 
+                <video aria-label="WAYO product walkthrough video" 
                     class="project-hero-video"
                     controls
                     playsinline
@@ -83,9 +85,9 @@
 
                         <div class="about-project-links">
                             <a class="project-link" href="https://www.figma.com/design/Ah8sPnFQX4XY44YZHuVdJb/wayo?node-id=32-314&t=wkpPfU5oYBS0gh2A-1" target="_blank" rel="noopener">
-                                <img class="link-icon" src="images/figma.svg" alt="Figma">
-                                <span>OPEN FIGMA FILE</span>
-                                <span>↗</span>
+                                <img class="link-icon" src="images/figma.svg" alt="">
+                                <span>OPEN FIGMA FILE<span class="visually-hidden"> (opens in a new tab)</span></span>
+                                <span aria-hidden="true">↗</span>
                             </a>
                         </div>
                     </div>
@@ -323,7 +325,7 @@
                         <p>The point wasn't the code. Building it meant I could test the real experience instead of stopping at a clickable prototype. It also showed me the gap between how a screen looks in Figma and how it behaves with real data, a real map and a real phone.</p>
                         <p>It changed how I design, too. When you're the one who has to build it, feasibility isn't a conversation at handoff. It's part of the design from the start.</p>
                         <div class="cta-row">
-                            <a class="live-cta live-cta--secondary" href="https://www.figma.com/design/Ah8sPnFQX4XY44YZHuVdJb/wayo?node-id=32-314&t=wkpPfU5oYBS0gh2A-1" target="_blank" rel="noopener">OPEN FIGMA FILE ↗</a>
+                            <a class="live-cta live-cta--secondary" href="https://www.figma.com/design/Ah8sPnFQX4XY44YZHuVdJb/wayo?node-id=32-314&t=wkpPfU5oYBS0gh2A-1" target="_blank" rel="noopener">OPEN FIGMA FILE ↗<span class="visually-hidden"> (opens in a new tab)</span></a>
                         </div>
                     </div>
                 </div>
@@ -532,8 +534,8 @@
 
                         <div class="contact-right">
                             <div class="contact-links">
-                                <a href="https://drive.google.com/file/d/1xqmo0mlseJ5Sgl7gSXcv04bjlP6XzUiI/view?usp=sharing" target="_blank">CV</a>
-                                <a href="https://www.linkedin.com/in/iryna-sahaidachna-98b002268/" target="_blank">LinkedIn</a>
+                                <a href="https://drive.google.com/file/d/1xqmo0mlseJ5Sgl7gSXcv04bjlP6XzUiI/view?usp=sharing" target="_blank" rel="noopener">CV<span class="visually-hidden"> (opens in a new tab)</span></a>
+                                <a href="https://www.linkedin.com/in/iryna-sahaidachna-98b002268/" target="_blank" rel="noopener">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a>
                                 <a href="mailto:sagaidachnaaa@gmail.com">Email</a>
                             </div>
                         </div>
@@ -541,14 +543,14 @@
 
                     <footer class="footer">
                         <p>Portfolio 2026</p>
-                        <a href="#top">Back to top ↑</a>
+                        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
                     </footer>
                 </div>
             </section>
         </div>
     </main>
 
-    <div class="lightbox-overlay" id="lightbox-overlay" aria-hidden="true">
+    <div class="lightbox-overlay" id="lightbox-overlay" role="dialog" aria-modal="true" aria-label="Enlarged image" aria-hidden="true">
         <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close image">×</button>
         <img src="" alt="" id="lightbox-image">
     </div>
@@ -560,12 +562,16 @@
             var closeBtn = document.getElementById('lightbox-close');
             var triggers = document.querySelectorAll('.lightbox-trigger');
 
+            var lastFocus = null;
+
             function openLightbox(src, alt) {
+                lastFocus = document.activeElement;
                 img.src = src;
                 img.alt = alt || '';
                 overlay.classList.add('is-open');
                 overlay.setAttribute('aria-hidden', 'false');
                 document.body.style.overflow = 'hidden';
+                closeBtn.focus();
             }
 
             function closeLightbox() {
@@ -573,7 +579,16 @@
                 overlay.setAttribute('aria-hidden', 'true');
                 document.body.style.overflow = '';
                 img.src = '';
+                if (lastFocus) lastFocus.focus();
             }
+
+            /* Keep keyboard focus inside the open dialog */
+            overlay.addEventListener('keydown', function (e) {
+                if (e.key === 'Tab' && overlay.classList.contains('is-open')) {
+                    e.preventDefault();
+                    closeBtn.focus();
+                }
+            });
 
             triggers.forEach(function (el) {
                 el.addEventListener('click', function () {

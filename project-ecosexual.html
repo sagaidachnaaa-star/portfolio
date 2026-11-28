@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ecosexual</title>
+  <title>Ecosexual — Iryna Sahaidachna</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Electrolize&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Lexend+Deca:wght@100..900&display=swap" rel="stylesheet">
@@ -11,8 +11,10 @@
   <link rel="stylesheet" href="ecosexual.css">
   <script src="https://cdn.amplitude.com/libs/analytics-browser-2.45.10-min.js.gz"></script>
   <script src="analytics.js" defer></script>
+  <link rel="stylesheet" href="accessibility.css?v=1">
 </head>
-<body id="top" class="ecosexual-page"> 
+<body id="top" class="ecosexual-page">
+    <a class="skip-link" href="#main-content">Skip to main content</a> 
     <header class = "header">
         <div class="container-header">
             <div class="logo">
@@ -25,26 +27,26 @@
                     <li><a href="#contact">Contact</a></li>
                 </ul>
 
-                <a class="cv-button" href="https://drive.google.com/file/d/1xqmo0mlseJ5Sgl7gSXcv04bjlP6XzUiI/view?usp=sharing" target="_blank">MY CV</a>
+                <a class="cv-button" href="https://drive.google.com/file/d/1xqmo0mlseJ5Sgl7gSXcv04bjlP6XzUiI/view?usp=sharing" target="_blank" rel="noopener">MY CV<span class="visually-hidden"> (opens in a new tab)</span></a>
             </nav>
         </div>
     </header>
-<main class="project-page">
+<main id="main-content" tabindex="-1" class="project-page">
     <div class="page-container">
         <div class="back-home">
             <a href="index.html">
-                <span class="back-arrow">←</span>
+                <span class="back-arrow" aria-hidden="true">←</span>
                 <span>Back to home page</span>
             </a>
         </div>
         <section class="project-hero">
             <div class="project-title">
-                <span class="project-flag">🌱</span>
+                <span class="project-flag" aria-hidden="true">🌱</span>
                 <h1>Ecosexual</h1>
             </div>
         </section>
         <section class="project-mockups">
-                <video
+                <video aria-label="Ecosexual product walkthrough video"
                     class="project-hero-video"
                     controls
                     playsinline
@@ -70,16 +72,16 @@
                 </div>
                 <div class="about-project-divider"></div>
                 <div class="about-project-links">
-                    <a href="https://www.figma.com/design/QF6GHrGedt1fxrwTG9SiHC/Ecosexual?node-id=0-1&t=EHGQAelLZxR3BnJO-1" target="_blank">
-                        <img class="link-icon" src="images/figma.svg" alt="Figma">
-                        <span>OPEN FIGMA FILE</span>
-                        <span>↗</span>
+                    <a href="https://www.figma.com/design/QF6GHrGedt1fxrwTG9SiHC/Ecosexual?node-id=0-1&t=EHGQAelLZxR3BnJO-1" target="_blank" rel="noopener">
+                        <img class="link-icon" src="images/figma.svg" alt="">
+                        <span>OPEN FIGMA FILE<span class="visually-hidden"> (opens in a new tab)</span></span>
+                        <span aria-hidden="true">↗</span>
                     </a>
 
-                    <a href="https://www.figma.com/proto/QF6GHrGedt1fxrwTG9SiHC/Ecosexual?node-id=1-1514&t=EHGQAelLZxR3BnJO-1" target="_blank">
-                        <span>▶</span>
-                        <span>PLAY WITH PROTOTYPE</span>
-                        <span>↗</span>
+                    <a href="https://www.figma.com/proto/QF6GHrGedt1fxrwTG9SiHC/Ecosexual?node-id=1-1514&t=EHGQAelLZxR3BnJO-1" target="_blank" rel="noopener">
+                        <span aria-hidden="true">▶</span>
+                        <span>PLAY WITH PROTOTYPE<span class="visually-hidden"> (opens in a new tab)</span></span>
+                        <span aria-hidden="true">↗</span>
                     </a>
                 </div>
 
@@ -403,8 +405,8 @@
 
                     <div class="contact-right">
                         <div class="contact-links">
-                            <a href="https://drive.google.com/file/d/1xqmo0mlseJ5Sgl7gSXcv04bjlP6XzUiI/view?usp=sharing" target="_blank">CV</a>
-                            <a href="https://www.linkedin.com/in/iryna-sahaidachna-98b002268/" target="_blank">LinkedIn</a>
+                            <a href="https://drive.google.com/file/d/1xqmo0mlseJ5Sgl7gSXcv04bjlP6XzUiI/view?usp=sharing" target="_blank" rel="noopener">CV<span class="visually-hidden"> (opens in a new tab)</span></a>
+                            <a href="https://www.linkedin.com/in/iryna-sahaidachna-98b002268/" target="_blank" rel="noopener">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a>
                             <a href="mailto:sagaidachnaaa@gmail.com">Email</a>
                         </div>
                     </div>
@@ -412,10 +414,9 @@
 
                 <footer class="footer">
                     <p>Portfolio 2026</p>
-                    <a href="#top">Back to top ↑</a>
+                    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
                 </footer>
             </div>
-        </section>
     </main>
 </body>
 </html>

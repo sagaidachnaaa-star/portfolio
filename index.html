@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Portfolio</title>
+    <title>Iryna Sahaidachna — Product Designer</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,14 +14,16 @@
         rel="stylesheet"
     >
 
-    <link rel="stylesheet" href="styles.css?v=3">
+    <link rel="stylesheet" href="styles.css?v=4">
 
     <!-- Amplitude -->
     <script src="https://cdn.amplitude.com/libs/analytics-browser-2.45.10-min.js.gz"></script>
     <script src="analytics.js" defer></script>
+  <link rel="stylesheet" href="accessibility.css?v=1">
 </head>
 
 <body id="top" class="home-page">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
     <header class="header">
         <div class="page-container header-inner">
@@ -54,12 +56,12 @@
                 <a
                     class="cv-button"
                     href="https://drive.google.com/file/d/1xqmo0mlseJ5Sgl7gSXcv04bjlP6XzUiI/view?usp=sharing"
-                    target="_blank"
+                    target="_blank" rel="noopener"
                     data-analytics="CV Opened"
                     data-location="Header"
                 >
                     MY CV
-                </a>
+                <span class="visually-hidden"> (opens in a new tab)</span></a>
 
             </nav>
 
@@ -67,7 +69,7 @@
     </header>
 
 
-    <main>
+    <main id="main-content" tabindex="-1">
 
         <div class="page-container">
 
@@ -193,7 +195,7 @@
                                 </p>
 
                                 <p class="work-description4">
-                                    🧭 WAYO
+                                    <span aria-hidden="true">🧭</span> WAYO
                                 </p>
 
                             </div>
@@ -229,7 +231,7 @@
                                 </p>
 
                                 <p class="work-description1">
-                                    🇺🇦 Ukrainian Children SOS
+                                    <span aria-hidden="true">🇺🇦</span> Ukrainian Children SOS
                                 </p>
 
                             </div>
@@ -238,34 +240,51 @@
 
 
 
-                        <!-- Ecosexual -->
+                        <!-- LuxBrew -->
 
                         <a
-                            class="work-card2"
-                            href="project-ecosexual.html"
+                            class="work-card4"
+                            href="project-luxbrew.html"
                             data-analytics="Project Opened"
-                            data-project="Ecosexual"
+                            data-project="LuxBrew"
                             data-location="Homepage"
                         >
 
-                            <div class="work-card2-image-box grey-card">
+                            <div class="work-card4-image-box grey-card">
 
-                                <img
-                                    src="images/Mockup2.png"
-                                    alt="Ecosexual project"
-                                >
+                                <div class="bk-mobiles">
+
+                                    <img
+                                        class="bk-mobile lux-screen"
+                                        src="images/luxbrew/luxbrew_home.png"
+                                        alt="LuxBrew Home screen"
+                                    >
+
+                                    <img
+                                        class="bk-mobile lux-screen"
+                                        src="images/luxbrew/luxbrew_brew_everyday.png"
+                                        alt="LuxBrew Make coffee screen"
+                                    >
+
+                                    <img
+                                        class="bk-mobile lux-screen"
+                                        src="images/luxbrew/luxbrew_brewing.png"
+                                        alt="LuxBrew brewing screen"
+                                    >
+
+                                </div>
 
                             </div>
 
 
-                            <div class="work-text2">
+                            <div class="work-text4">
 
-                                <p class="work-title2">
-                                    Redesigned the shopping experience to reduce drop-off before cart
+                                <p class="work-title4">
+                                    Designed a connected coffee brewing experience balancing everyday simplicity with advanced customisation.
                                 </p>
 
-                                <p class="work-description2">
-                                    🌱 Ecosexual
+                                <p class="work-description4">
+                                    <span aria-hidden="true">☕</span> LuxBrew
                                 </p>
 
                             </div>
@@ -318,7 +337,43 @@
                                 </p>
 
                                 <p class="work-description3">
-                                    🏡 Smart Home
+                                    <span aria-hidden="true">🏡</span> Smart Home
+                                </p>
+
+                            </div>
+
+                        </a>
+
+
+
+                        <!-- Ecosexual -->
+
+                        <a
+                            class="work-card2"
+                            href="project-ecosexual.html"
+                            data-analytics="Project Opened"
+                            data-project="Ecosexual"
+                            data-location="Homepage"
+                        >
+
+                            <div class="work-card2-image-box grey-card">
+
+                                <img
+                                    src="images/Mockup2.png"
+                                    alt="Ecosexual project"
+                                >
+
+                            </div>
+
+
+                            <div class="work-text2">
+
+                                <p class="work-title2">
+                                    Redesigned the shopping experience to reduce drop-off before cart
+                                </p>
+
+                                <p class="work-description2">
+                                    <span aria-hidden="true">🌱</span> Ecosexual
                                 </p>
 
                             </div>
@@ -364,25 +419,25 @@
 
                                 <a
                                     href="https://drive.google.com/file/d/1xqmo0mlseJ5Sgl7gSXcv04bjlP6XzUiI/view?usp=sharing"
-                                    target="_blank"
+                                    target="_blank" rel="noopener"
                                     data-analytics="CV Opened"
                                     data-location="Contact Section"
                                 >
                                     CV
-                                </a>
+                                <span class="visually-hidden"> (opens in a new tab)</span></a>
 
 
                                 <!-- LinkedIn -->
 
                                 <a
                                     href="https://www.linkedin.com/in/iryna-sahaidachna-98b002268/"
-                                    target="_blank"
+                                    target="_blank" rel="noopener"
                                     data-analytics="External Link Clicked"
                                     data-destination="LinkedIn"
                                     data-location="Contact Section"
                                 >
                                     LinkedIn
-                                </a>
+                                <span class="visually-hidden"> (opens in a new tab)</span></a>
 
 
                                 <!-- Email -->
@@ -411,7 +466,7 @@
                         </p>
 
                         <a href="#top">
-                            Back to top ↑
+                            Back to top <span aria-hidden="true">↑</span>
                         </a>
 
                     </footer>
